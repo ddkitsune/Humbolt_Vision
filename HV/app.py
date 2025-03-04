@@ -12,6 +12,8 @@ import torchvision.models as models
 from werkzeug.utils import secure_filename
 import io
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = 'static/uploads'
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max upload
